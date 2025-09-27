@@ -136,4 +136,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 **Disclaimer**: This smart contract is provided for educational and development purposes. Always conduct thorough testing and security audits before deploying to mainnet with real value.
-![scrshot](https://github.com/user-attachments/assets/b610c87a-baeb-4406-82f6-5992cbbd7f22)
+<img width="1906" height="971" alt="Screenshot 2025-09-27 223009" src="https://github.com/user-attachments/assets/e0b6b508-eab3-46cb-9a28-14eff3752c84" />
+
